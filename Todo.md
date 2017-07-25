@@ -1,11 +1,11 @@
-- create a HTML/CSS **settings** page with UI for Dashboard/General
-- create a HTML/CSS elements for the Dashboard **view** (view currently empty)
-- create a HTML/CSS **settings** page for a specific(selected) Vault
-- create a HTML/CSS **view** page for a specific(selected) Vault
-- edit HTML/CSS selected vault page to provide vault content preview inside the edit page
-- vault owner to link to the profile page accordingly
-- create a HTML/CSS **Profile** page for trusted users
-- add a static/hardcoded user to trusted users page
-- create an angular service for **Vaults** data using two way data binding and a factory
-- add a "new vault" button and functionality
-- add a "new vault content" button and functionality
+- [ ] create a HTML/CSS **settings** page with UI for Dashboard/General
+- [ ] create a HTML/CSS elements for the Dashboard **view** (view currently empty)
+- [ ] create a HTML/CSS **settings** page for a specific(selected) Vault
+- [ ] create a HTML/CSS **view** page for a specific(selected) Vault
+- [ ] edit HTML/CSS selected vault page to provide vault content preview inside the edit page
+- [ ] vault owner to link to the profile page accordingly
+- [ ] create a HTML/CSS **Profile** page for trusted users
+- [ ] add a static/hardcoded user to trusted users page
+- [ ] create an angular service for **Vaults** data using two way data binding and a factory
+- [ ] add a "new vault" button and functionality
+- [ ] add a "new vault content" button and functionality

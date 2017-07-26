@@ -1,3 +1,4 @@
+- [ ] reorganize file tree structure
 - [ ] create a HTML/CSS **settings** page with UI for Dashboard/General
 - [ ] create a HTML/CSS elements for the Dashboard **view** (view currently empty)
 - [ ] create a HTML/CSS **settings** page for a specific(selected) Vault
